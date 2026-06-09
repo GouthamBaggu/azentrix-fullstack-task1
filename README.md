@@ -1,1 +1,0 @@
-# azentrix-fullstack-task1
