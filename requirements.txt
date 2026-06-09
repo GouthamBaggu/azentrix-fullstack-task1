@@ -1,0 +1,4 @@
+pandas
+apscheduler
+sqlite3
+logging
